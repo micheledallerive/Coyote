@@ -356,8 +356,8 @@ extern bool en_hmm;
     #define N_MEM_BLOCKS 64                                 // 32 PCs with 2 ports each
     #define MEM_BLOCK_SIZE (512UL * 1024UL * 1024UL)        // 512 MB per port per PC
     #define MEM_START (256UL * 1024UL * 1024UL * 1024UL)
-    #define N_SMALL_CHUNKS (64UL * 1024UL)
-    #define N_LARGE_CHUNKS (64UL * 1024UL)
+    #define N_SMALL_CHUNKS (16UL * 1024UL)
+    #define N_LARGE_CHUNKS (112UL * 1024UL)
 #endif
 
 // Reconfiguration constants
